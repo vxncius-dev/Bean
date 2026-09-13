@@ -6,19 +6,32 @@ Bean é um aplicativo leve de compartilhamento de arquivos em rede local, desenv
 
 ## Instalação
 
-Baixe o instalador **`Bean-Setup-1.0.2.exe`** na [versão v1.0.2](https://github.com/vxncius-dev/Bean/releases/tag/v1.0.2) e execute-o para instalar o Bean. O instalador também está disponível no repositório no caminho `Releases/Bean 1.0.2/Bean-Setup-1.0.2.exe`.
+### Windows
+
+Baixe o instalador **`Bean-Setup-1.2.0.exe`** na [versão v1.2.0](https://github.com/vxncius-dev/Bean/releases/tag/v1.2.0) e execute-o para instalar o Bean. O instalador também cria um atalho no Menu Iniciar e, opcionalmente, na Área de Trabalho.
 
 Após instalar, abra o aplicativo e utilize o endereço ou o QR Code exibidos para se conectar a partir de outro dispositivo.
 
-O aplicativo armazena os arquivos compartilhados localmente no computador hospedeiro. O authtoken do ngrok também é armazenado localmente, de forma criptografada, utilizando o Windows DPAPI.
+### Android
+
+Baixe o **`Bean-v1.2.0.apk`** na [versão v1.2.0](https://github.com/vxncius-dev/Bean/releases/tag/v1.2.0) e instale no seu dispositivo Android (Ativar instalação de fontes desconhecidas).
+
+O app Android permite:
+- Enviar e receber arquivos pela rede local
+- Escanear QR Code para conexão rápida
+- Acessar remotamente via túnel Ngrok
+- Armazenamento seguro de tokens criptografados
+
+## Funcionalidades
+
+- **Rede local:** Compartilhe arquivos sem internet, apenas conectado ao mesmo Wi-Fi
+- **QR Code:** Conecte dispositivos escaneando o QR Code exibido no app
+- **Túnel remoto:** Crie links HTTPS temporários via ngrok para acesso fora da rede
+- **Multiplataforma:** Disponível para Windows e Android
 
 ## Acesso remoto
 
 Abra as Configurações, cole seu authtoken do ngrok e inicie o túnel. O Bean atualizará o endereço e o QR Code exibidos para o link HTTPS gerado. Ao encerrar o túnel, o aplicativo retorna automaticamente ao endereço da rede local.
-
-## Status
-
-O APK para Android está em desenvolvimento e será disponibilizado em breve.
 
 ## Licença
 
