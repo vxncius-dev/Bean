@@ -8,13 +8,13 @@ Bean é um aplicativo leve de compartilhamento de arquivos em rede local, desenv
 
 ### Windows
 
-Baixe o instalador **`Bean-Setup-1.2.0.exe`** na [versão v1.2.0](https://github.com/vxncius-dev/Bean/releases/tag/v1.2.0) e execute-o para instalar o Bean. O instalador também cria um atalho no Menu Iniciar e, opcionalmente, na Área de Trabalho.
+Baixe o instalador **`Bean-Setup-1.2.2.exe`** na [versão v1.2.2](https://github.com/vxncius-dev/Bean/releases/tag/v1.2.2) e execute-o para instalar o Bean. O instalador também cria um atalho no Menu Iniciar e, opcionalmente, na Área de Trabalho.
 
 Após instalar, abra o aplicativo e utilize o endereço ou o QR Code exibidos para se conectar a partir de outro dispositivo.
 
 ### Android
 
-Baixe o **`Bean-v1.2.0.apk`** na [versão v1.2.0](https://github.com/vxncius-dev/Bean/releases/tag/v1.2.0) e instale no seu dispositivo Android (Ativar instalação de fontes desconhecidas).
+Baixe o **`Bean-v1.2.2.apk`** na [versão v1.2.2](https://github.com/vxncius-dev/Bean/releases/tag/v1.2.2) e instale no seu dispositivo Android (Ativar instalação de fontes desconhecidas).
 
 O app Android permite:
 - Enviar e receber arquivos pela rede local
