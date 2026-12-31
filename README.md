@@ -16,9 +16,17 @@ O Bean utiliza o runtime Microsoft Edge WebView2. Após a instalação, abra o a
 
 ### Android
 
-Baixe o **[Bean-v1.2.2.apk](https://github.com/vxncius-dev/Bean/releases/download/v1.2.2/Bean-v1.2.2.apk)** e instale-o no seu dispositivo Android, autorizando a instalação de fontes desconhecidas quando necessário.
+Baixe o **[Bean-v1.3.1.apk](https://github.com/vxncius-dev/Bean/releases/download/v1.3.1/Bean-v1.3.1.apk)** e instale-o no seu dispositivo Android, autorizando a instalação de fontes desconhecidas quando necessário.
 
-O cliente Android 1.2.2 é compatível com o servidor Windows 1.3.0 e permite enviar, receber arquivos e escanear QR Codes para conectar-se pela rede local ou por túnel remoto.
+O cliente Android 1.3.1 é compatível com o servidor Windows 1.3.0 e permite enviar, receber arquivos e escanear QR Codes para conectar-se pela rede local ou por túnel remoto.
+
+### Atualizações no Android
+
+A versão 1.3.1 introduz a verificação de atualizações ao abrir o aplicativo. Quando uma versão mais recente está disponível, o Bean exibe na home uma tela de atualização com as melhorias e correções publicadas no [manifesto](manifest.json).
+
+O download do APK é feito pelo GitHub, com conferência do tamanho, SHA-256, identificação do pacote e assinatura antes de abrir o instalador do Android. A instalação depende da autorização do usuário nas configurações do dispositivo.
+
+Os usuários de versões Android anteriores à 1.3.1 devem instalar o novo APK manualmente uma primeira vez.
 
 ## Arquitetura
 
