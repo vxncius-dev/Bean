@@ -1,0 +1,27 @@
+{
+    "schemaVersion":  1,
+    "windows":  {
+                    "version":  "1.3.0",
+                    "url":  "https://github.com/vxncius-dev/Bean/releases/download/v1.3.0/Bean-Setup-1.3.0.exe",
+                    "sha256":  "11a30b959cc9f66e57c7b1155f3a639db7590bb478bf11dcc8a9bc55566a1636",
+                    "size":  4856919,
+                    "changes":  [
+                                    "Backend reescrito em Rust",
+                                    "Transferências em streaming e gerenciamento de rede aprimorado"
+                                ]
+                },
+    "android":  {
+                    "version":  "1.3.1",
+                    "versionCode":  131,
+                    "packageName":  "com.vxncius.bean",
+                    "url":  "https://github.com/vxncius-dev/Bean/releases/download/v1.3.1/Bean-v1.3.1.apk",
+                    "sha256":  "4178a6623182401ae8495dc51e5ac0a18cce8e2d460f1afb347d09e83a6b60be",
+                    "size":  33547875,
+                    "changes":  [
+                                    "Verificação automática de novas versões ao abrir o aplicativo.",
+                                    "Tela de atualização com informações e melhorias vindas do manifesto.",
+                                    "Validação do SHA-256, pacote e assinatura antes da instalação.",
+                                    "Solicitação de permissão para instalação de APK e configurações restritas durante a atualização obrigatória."
+                                ]
+                }
+}
